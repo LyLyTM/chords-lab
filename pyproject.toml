@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chords-lab"
+version = "0.1.0"
+description = "Exact small-scale simulation of chord-light graphs and cycles with many chords (arXiv:2612.28629)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["chords_lab"]
